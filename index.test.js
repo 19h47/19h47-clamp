@@ -1,3 +1,5 @@
+import { expect, test } from 'vitest';
+
 import clamp from './index.js';
 
 const tests = [
