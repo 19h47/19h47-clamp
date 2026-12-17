@@ -1,5 +1,7 @@
 # @19h47/clamp
 
+> **Deprecated.** Use `Math.min(Math.max(value, min), max)`, or CSS `clamp()` for styles.
+
 **@19h47/clamp** is a small module to clamp a number between an upper and lower bound.
 
 ```javascript
