@@ -11,5 +11,5 @@ clamp(100, 0, 50); // 50
 ## Test
 
 ```bash
-yarn test
+pnpm test
 ```

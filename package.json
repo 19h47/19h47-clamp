@@ -40,10 +40,11 @@
 		"test": "jest",
 		"prod": "webpack --mode=production --config webpack/webpack.config.js",
 		"dev": "webpack --mode=development --config webpack/webpack.config.js",
-		"deploy": "npm login && npm run prod && npm publish",
+		"release": "pnpm prod && pnpm publish --access public",
 		"start": "webpack-dev-server --mode=development --hot --config webpack/webpack.config.js"
 	},
 	"dependencies": {
 		"@babel/plugin-transform-runtime": "^7.12.1"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }

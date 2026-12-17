@@ -32,7 +32,6 @@ docs
 .vscode
 .prettierrc.js
 .babelrc.js
-yarn-error.log
 /webpack/
 index.test.js
 index.js
